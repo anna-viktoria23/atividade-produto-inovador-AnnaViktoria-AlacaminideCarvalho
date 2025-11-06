@@ -1,0 +1,91 @@
+*reset {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 3rem;
+    color:rgb(150, 65, 65);
+    background-color:rgba(255, 218, 185, 0.43);
+}
+
+p{
+    font-size: 1rem;
+    background-color:rgba(244, 132, 132, 0.211)
+}
+
+
+
+body {
+    font-family: 'Arimo', Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    background-color:rgb(250, 247, 243);
+}
+
+
+a{
+    color:rgb(215, 164, 98);
+    text-decoration: none;
+}
+
+a:visited {
+    color:rgb(223, 118, 118);
+}
+
+a:active{
+    color:rgb(250, 164, 136);
+}
+a:hover {
+    color:indianred;
+    text-decoration: underline;
+}
+
+.imagem-post{
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+    border-radius: 1px;
+    padding: 1rem;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table > th, td {
+    padding: 0.25rem;
+    text-align: left;
+    border-bottom:rgb(241, 192, 192) 1px solid;
+}
+
+tr:nth-child(even) {
+    background-color:blanchedalmond
+}
+
+h2 + h3 {
+    color:rgba(86, 48, 48, 0.786)
+}
+
+
+h2 {
+    color: rgb(151, 82, 82);
+    font-size: 2rem
+}
+
+h3 {
+    color: rgb(127, 81, 81)
+}
+
+footer{
+    background-color:rgba(205, 92, 92, 0.288)
+}
+
+main {
+    background-color:rgba(255, 218, 185, 0.43)
+}
+
+h2::first-letter{
+    color:indianred
+}
