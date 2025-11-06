@@ -12,7 +12,7 @@ h1 {
 
 p{
     font-size: 1rem;
-    background-color:rgba(244, 132, 132, 0.211)
+    background-color:rgba(244, 132, 132, 0.211);
 }
 
 
@@ -60,32 +60,40 @@ table > th, td {
     border-bottom:rgb(241, 192, 192) 1px solid;
 }
 
+thead {
+    background-color: rgba(205, 92, 92, 0.485);
+}
+
 tr:nth-child(even) {
-    background-color:blanchedalmond
+    background-color:blanchedalmond;
 }
 
 h2 + h3 {
-    color:rgba(86, 48, 48, 0.786)
+    color:rgba(86, 48, 48, 0.786);
 }
 
 
 h2 {
     color: rgb(151, 82, 82);
-    font-size: 2rem
+    font-size: 2rem;
 }
 
 h3 {
-    color: rgb(127, 81, 81)
+    color: rgb(127, 81, 81);
 }
 
 footer{
-    background-color:rgba(205, 92, 92, 0.288)
+    background-color:rgba(205, 92, 92, 0.288);
 }
 
 main {
-    background-color:rgba(255, 218, 185, 0.43)
+    background-color:rgba(255, 218, 185, 0.43);
 }
 
 h2::first-letter{
-    color:indianred
+    color:indianred;
+}
+
+p {
+    line-height: 1.50rem;
 }
